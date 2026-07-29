@@ -1,0 +1,252 @@
+[
+    {
+        "question": "Which keyword is used to define a function in Python?",
+        "options": [
+            "a) function",
+            "b) define",
+            "c) def",
+            "d) fun"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "What is the output of print(2 + 3)?",
+        "options": [
+            "a) 23",
+            "b) 5",
+            "c) Error",
+            "d) None"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "What is the capital of India?",
+        "options": [
+            "a) Mumbai",
+            "b) Delhi",
+            "c) Kolkata",
+            "d) Chennai"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Which symbol is used for single-line comments in Python?",
+        "options": [
+            "a) //",
+            "b) /*",
+            "c) #",
+            "d) <!--"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "Which of the following is not a core data type in Python?",
+        "options": [
+            "a) List",
+            "b) Dictionary",
+            "c) Tuple",
+            "d) Class"
+        ],
+        "answer": "d"
+    },
+    {
+        "question": "Which of the following functions is used to get the length of a list or string in Python?",
+        "options": [
+            "a) length()",
+            "b) size()",
+            "c) len()",
+            "d) count()"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "What is the correct file extension for Python files?",
+        "options": [
+            "a) .pt",
+            "b) .pyt",
+            "c) .python",
+            "d) .py"
+        ],
+        "answer": "d"
+    },
+    {
+        "question": "Which of the following is used to handle exceptions/errors in Python?",
+        "options": [
+            "a) try-except",
+            "b) do-catch",
+            "c) handleError",
+            "d) try-catch"
+        ],
+        "answer": "a"
+    },
+    {
+        "question": "What will be the output of print(type(10))?",
+        "options": [
+            "a) <class 'float'>",
+            "b) <class 'int'>",
+            "c) <class 'number'>",
+            "d) <class 'integer'>"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Which operator is used for exponentiation (raising a number to a power) in Python?",
+        "options": [
+            "a) ^",
+            "b) **",
+            "c) ^^",
+            "d) "
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "What does the `int()` function do when passed a valid float value like `int(5.9)`?",
+        "options": [
+            "a) Rounds it to 6",
+            "b) Truncates the decimal part and returns 5",
+            "c) Returns a float string",
+            "d) Throws a syntax error"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Which of the following data types is immutable in Python?",
+        "options": [
+            "a) List",
+            "b) Dictionary",
+            "c) Set",
+            "d) Tuple"
+        ],
+        "answer": "d"
+    },
+    {
+        "question": "What will be the output of `print(10 % 3)`?",
+        "options": [
+            "a) 3",
+            "b) 3.33",
+            "c) 1",
+            "d) 10"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "Which of the following methods adds an element to the end of a list?",
+        "options": [
+            "a) add()",
+            "b) append()",
+            "c) insert()",
+            "d) extend()"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Who developed the Python programming language?",
+        "options": [
+            "a) Dennis Ritchie",
+            "b) James Gosling",
+            "c) Guido van Rossum",
+            "d) Bjarne Stroustrup"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "How does Python indicate blocks of code?",
+        "options": [
+            "a) Brackets {}",
+            "b) Indentation",
+            "c) Begin and End keywords",
+            "d) Parentheses ()"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "What will `print(bool(0))` output?",
+        "options": [
+            "a) True",
+            "b) False",
+            "c) None",
+            "d) Error"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Which module in Python is used for random number generation?",
+        "options": [
+            "a) math",
+            "b) random",
+            "c) numerics",
+            "d) compute"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "What is the correct syntax to output \"Hello World\" in Python 3?",
+        "options": [
+            "a) echo \"Hello World\"",
+            "b) print(\"Hello World\")",
+            "c) printf(\"Hello World\");",
+            "d) console.log(\"Hello World\")"
+        ],
+        "answer": "b"
+    },
+    {
+        "question": "Which of the following statements is used to exit or terminate a loop prematurely?",
+        "options": [
+            "a) stop",
+            "b) exit",
+            "c) break",
+            "d) return"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "What will be the output of `print(3 * 'A')`?",
+        "options": [
+            "a) AAA",
+            "b) 3A",
+            "c) Error",
+            "d) A3"
+        ],
+        "answer": "a"
+    },
+    {
+        "question": "Which keyword is used to handle conditional branching (if-else statements)?",
+        "options": [
+            "a) switch",
+            "b) case",
+            "c) elif",
+            "d) elseif"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "What is the default return type of a function that does not explicitly return a value in Python?",
+        "options": [
+            "a) int",
+            "b) void",
+            "c) None",
+            "d) Null"
+        ],
+        "answer": "c"
+    },
+    {
+        "question": "Which of the following is used to define a block of code in Python instead of curly braces?",
+        "options": [
+            "a) Indentation",
+            "b) Semicolon",
+            "c) Quotation marks",
+            "d) Square brackets"
+        ],
+        "answer": "a"
+    },
+    {
+        "question": "What is the extension of a compiled Python file?",
+        "options": [
+            "a) .pyc",
+            "b) .python",
+            "c) .pt",
+            "d) .p"
+        ],
+        "answer": "a"
+    }
+]
